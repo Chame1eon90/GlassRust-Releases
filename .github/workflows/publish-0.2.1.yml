@@ -1,0 +1,28 @@
+name: Publish verified GlassRust 0.2.1
+on:
+  push:
+    branches: ['publish/v0.2.1']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'Chame1eon90/GlassRust-Releases' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Verify release assets
+        run: |
+          set -eu
+          cat parts/ipk.* > com.chame1eon.glassrust_0.2.1_arm.ipk
+          sha256sum -c checksums.txt
+      - name: Publish only the verified package, icon and catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.2.1 com.chame1eon.glassrust_0.2.1_arm.ipk app-icon-large.png repo.json \
+            --repo Chame1eon90/GlassRust-Releases --target b3ee1b6b31b965955f004166e65ace5af4864730 \
+            --title "GlassRust 0.2.1" \
+            --notes "Новая иконка с домом и кнопкой запуска. На первом ряду нажмите ↑ и OK, чтобы открыть настройки и проверить, где видна плитка GlassRust. Оформление меняется в Glasshouse Home. Устанавливается поверх 0.2.0 и не заменяет системный Home."

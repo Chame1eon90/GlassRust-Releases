@@ -10,21 +10,21 @@
       "id": "com.chame1eon.glassrust",
       "title": "GlassRust",
       "shortDescription": "Тестовый лаунчер для LG webOS. Русский интерфейс, живое боке и северное сияние. Не заменяет Home.",
-      "iconUri": "https://github.com/Chame1eon90/GlassRust-Releases/releases/download/v0.2.0/app-icon-large.png",
+      "iconUri": "https://github.com/Chame1eon90/GlassRust-Releases/releases/download/v0.2.1/app-icon-large.png",
       "manifest": {
         "id": "com.chame1eon.glassrust",
-        "version": "0.2.0",
+        "version": "0.2.1",
         "type": "native",
         "title": "GlassRust",
         "appDescription": "Приложения и Glasshouse",
-        "iconUri": "https://github.com/Chame1eon90/GlassRust-Releases/releases/download/v0.2.0/app-icon-large.png",
+        "iconUri": "https://github.com/Chame1eon90/GlassRust-Releases/releases/download/v0.2.1/app-icon-large.png",
         "sourceUrl": "https://github.com/Chame1eon90/GlassRust-Releases",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/Chame1eon90/GlassRust-Releases/releases/download/v0.2.0/com.chame1eon.glassrust_0.2.0_arm.ipk",
+        "ipkUrl": "https://github.com/Chame1eon90/GlassRust-Releases/releases/download/v0.2.1/com.chame1eon.glassrust_0.2.1_arm.ipk",
         "ipkHash": {
-          "sha256": "8c08953bbb05378bb12c152a45ee86769eaf0321bd2d6431329d43072a0f67e2"
+          "sha256": "baec5bb000444447c6262eb2b9be4bcfbf3d7f9c676379051ef35e2259a6129b"
         },
-        "ipkSize": 17182054
+        "ipkSize": 17203332
       }
     }
   ]
